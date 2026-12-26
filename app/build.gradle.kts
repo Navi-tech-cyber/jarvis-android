@@ -16,3 +16,7 @@ android {
         versionName = "1.0"
     }
 }
+
+dependencies {
+    implementation("com.github.msnilsen:openwakeword-android:0.1.0")
+}
